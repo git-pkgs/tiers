@@ -1,6 +1,6 @@
 module github.com/git-pkgs/tiers
 
-go 1.27.1
+go 1.27.5
 
 require (
 	github.com/git-pkgs/managers v0.14.0
